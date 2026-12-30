@@ -5,3 +5,15 @@ Von der Schweiz aus ist Rapallo mit dem Zug sehr gut erreichbar (u.a. mit tägli
 
 
 ## Zimmer & Ausstattung
+
+Neben einem grosszügigen Wohnzimmer mit Esstisch und Sofa verfügt die Wohnung über ein Schlafzimmer mit Doppelbett sowie ein weiteres kleines Schlafzimmer mit einem Einzelbett und einer zusätzlichen Matratze.
+
+## Wohnzimmer
+
+## Grosses Schlafzimmer
+
+## Kleines Schlafzimmer
+
+## Küche & Bad
+
+## Dachterasse
