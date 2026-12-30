@@ -15,5 +15,11 @@ Neben einem grosszügigen Wohnzimmer mit Esstisch und Sofa verfügt die Wohnung 
 ## Kleines Schlafzimmer
 
 ## Küche & Bad
+Die Küche ist voll ausgestattet. 
+
+Ausserdem gibt es in der Küche eine Waschmaschine. 
 
 ## Dachterasse
+Die grosszügige Dachterasse gehört zur Wohnung und bietet einen schönen Blick in Richtung Monte Zuccharello auf der einen und auf Rapallo und dessen Hinterland auf der anderen Seite. 
+
+![Dachterrasse](images/dachterrasse.jpeg)
