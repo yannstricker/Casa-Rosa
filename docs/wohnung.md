@@ -8,11 +8,19 @@ Von der Schweiz aus ist Rapallo mit dem Zug sehr gut erreichbar (u.a. mit tägli
 
 Neben einem grosszügigen Wohnzimmer mit Esstisch und Sofa verfügt die Wohnung über ein Schlafzimmer mit Doppelbett sowie ein weiteres kleines Schlafzimmer mit einem Einzelbett und einer zusätzlichen Matratze.
 
+Bettbezüge müssen selber mitgenommen werden. 
+
 ## Wohnzimmer
+- Esstisch
+- Sofa
+- Sitzecke
 
 ## Grosses Schlafzimmer
+- Doppelbett
+- Kleiderschrank
 
 ## Kleines Schlafzimmer
+- Einzelbett
 
 ## Küche & Bad
 Die Küche ist voll ausgestattet. 
